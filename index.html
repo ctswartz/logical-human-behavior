@@ -12,14 +12,14 @@
 <html lang="en">
 
 <head>
+
     <!-- Document Metadata -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta
         name="description"
-        content="Logical Human Behavior is an independent data-driven 
-                 publication exploring culture, society, and technology."
+        content="Logical Human Behavior is an independent data-driven publication exploring culture, society, and technology."
     >
 
     <meta name="author" content="Courtney Swartz">
@@ -27,9 +27,13 @@
 
     <title>Logical Human Behavior</title>
 
+    <!-- Brand Assets -->
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+
     <!-- Stylesheets and Scripts -->
     <link rel="stylesheet" href="style.css">
     <script src="app.js" defer></script>
+
 </head>
 
 <body>
@@ -47,20 +51,26 @@
 
     <header class="site-header shell">
 
+        <!-- Publication Wordmark -->
+
         <a
             class="wordmark"
             href="#home"
             aria-label="Logical Human Behavior home"
         >
-            <span class="mark" aria-hidden="true">
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
-            </span>
+            <img
+                src="logo.svg"
+                class="brand-logo"
+                alt=""
+                width="38"
+                height="38"
+            >
 
             LHB<span class="accent">.</span>
+
         </a>
+
+        <!-- Primary Navigation -->
 
         <nav aria-label="Main navigation">
             <a href="#culture" data-route="culture">Culture</a>

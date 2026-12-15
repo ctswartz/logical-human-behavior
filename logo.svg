@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    Logical Human Behavior
+    Primary Brand Symbol
+
+    File: logo.svg
+    Author: Courtney Swartz
+    Description: Geometric brand mark representing convergence,
+                 interconnected perspectives, and human behavior.
+-->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 180 180"
+     role="img"
+     aria-labelledby="logo-title">
+
+    <title id="logo-title">Logical Human Behavior Logo</title>
+
+    <g transform="translate(90 90)"
+       stroke-width="20"
+       stroke-linecap="round">
+
+        <!-- Primary Indigo Axis -->
+
+        <g stroke="#30275C">
+            <line x1="0" y1="-40" x2="0" y2="-66"/>
+            <line x1="40" y1="0" x2="66" y2="0"/>
+            <line x1="0" y1="40" x2="0" y2="66"/>
+            <line x1="-40" y1="0" x2="-66" y2="0"/>
+        </g>
+
+        <!-- Dusty Rose Diagonal -->
+
+        <g stroke="#BC8597">
+            <line x1="0" y1="-40" x2="0" y2="-60"
+                  transform="rotate(45)"/>
+
+            <line x1="0" y1="-40" x2="0" y2="-60"
+                  transform="rotate(225)"/>
+        </g>
+
+        <!-- Terracotta Diagonal -->
+
+        <g stroke="#B66D55">
+            <line x1="0" y1="-40" x2="0" y2="-60"
+                  transform="rotate(135)"/>
+
+            <line x1="0" y1="-40" x2="0" y2="-60"
+                  transform="rotate(315)"/>
+        </g>
+
+        <!-- Central Point -->
+
+        <circle cx="0"
+                cy="0"
+                r="20"
+                fill="#30275C"/>
+
+    </g>
+
+</svg>

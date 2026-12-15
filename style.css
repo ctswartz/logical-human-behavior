@@ -16,11 +16,13 @@
 :root {
 
     /* Color Palette */
-    --paper: #f7f4eb;
-    --ink: #24221f;
-    --muted: #615e56;
-    --indigo: #30275c;
-    --line: #c9c3b6;
+    --paper: #F7F4EB;
+    --ink: #24221F;
+    --muted: #615E56;
+    --indigo: #30275C;
+    --rose: #BC8597;
+    --terracotta: #B66D55;
+    --line: #C9C3B6;
 
     /* Typography */
     --serif: Georgia, "Times New Roman", serif;
@@ -180,45 +182,36 @@ main:focus {
    06. Brand Identity
    ========================================================================== */
 
+/* Primary publication wordmark. */
+
 .wordmark {
     display: inline-flex;
     align-items: center;
 
-    gap: 6px;
+    gap: 8px;
 
     font-family: var(--sans);
     font-size: 29px;
     font-weight: 800;
     letter-spacing: -2px;
     line-height: 1;
+
+    white-space: nowrap;
 }
 
 .wordmark .accent {
-    margin-left: -5px;
+    margin-left: -7px;
 }
 
-/* Geometric brand mark constructed from four circular elements. */
+/* Scalable SVG brand symbol. */
 
-.mark {
-    width: 24px;
-    height: 24px;
+.brand-logo {
+    width: 38px;
+    height: 38px;
 
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    flex-shrink: 0;
 
-    gap: 3px;
-
-    transform: rotate(-9deg);
-}
-
-.mark i {
-    background-color: var(--indigo);
-    border-radius: 50%;
-}
-
-.mark i:last-child {
-    background-color: transparent;
-    border: 1px solid var(--indigo);
+    object-fit: contain;
 }
 
 
@@ -453,6 +446,11 @@ nav a[aria-current="page"] {
 
         gap: 8px;
         padding-block: 17px 9px;
+    }
+
+    .brand-logo {
+        width: 34px;
+        height: 34px;
     }
 
     nav {
