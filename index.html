@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<!--
+    Logical Human Behavior
+    Document Structure
+
+    File: index.html
+    Author: Courtney Swartz
+    Description: Defines the semantic structure, publication layout,
+                 primary navigation, and page content.
+-->
+
+<html lang="en">
+
+<head>
+    <!-- Document Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Logical Human Behavior is an independent data-driven 
+                 publication exploring culture, society, and technology."
+    >
+
+    <meta name="author" content="Courtney Swartz">
+    <meta name="theme-color" content="#F7F4EB">
+
+    <title>Logical Human Behavior</title>
+
+    <!-- Stylesheets and Scripts -->
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ==================================================================
+         Accessibility
+         ================================================================== -->
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+
+    <!-- ==================================================================
+         Site Header and Primary Navigation
+         ================================================================== -->
+
+    <header class="site-header shell">
+
+        <a
+            class="wordmark"
+            href="#home"
+            aria-label="Logical Human Behavior home"
+        >
+            <span class="mark" aria-hidden="true">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+            </span>
+
+            LHB<span class="accent">.</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#culture" data-route="culture">Culture</a>
+            <a href="#society" data-route="society">Society</a>
+            <a href="#technology" data-route="technology">Technology</a>
+            <a href="#about" data-route="about">About</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ==================================================================
+         Main Content
+         ================================================================== -->
+
+    <main id="main" class="shell" tabindex="-1">
+
+
+        <!-- ==============================================================
+             Homepage
+             ============================================================== -->
+
+        <section class="page" data-page="home" id="home">
+
+            <!-- Publication Masthead -->
+
+            <header class="masthead">
+
+                <h1>
+                    Logical Human Behavior<span class="accent">.</span>
+                </h1>
+
+                <div class="masthead-bottom">
+
+                    <p class="tagline">
+                        Culture, curiosity, &amp; correlations.
+                    </p>
+
+                    <p class="description">
+                        An independent publication exploring culture,
+                        society, and technology through data.
+                    </p>
+
+                </div>
+
+            </header>
+
+
+            <!-- Latest Published Essays -->
+
+            <section class="archive" aria-labelledby="latest-heading">
+
+                <h2 id="latest-heading">Latest essays</h2>
+
+                <!-- Published essays will be added to this section. -->
+
+                <p class="empty-state">
+                    No essays published yet.
+                </p>
+
+            </section>
+
+        </section>
+
+
+        <!-- ==============================================================
+             Culture
+             ============================================================== -->
+
+        <section
+            class="page category"
+            data-page="culture"
+            id="culture"
+            hidden
+        >
+
+            <header class="page-heading">
+
+                <h1>Culture<span class="accent">.</span></h1>
+
+                <p>
+                    Music, film, media, and the patterns behind
+                    popular culture.
+                </p>
+
+            </header>
+
+            <!-- Culture essays will be added to this section. -->
+
+            <p class="empty-state">
+                No essays published yet.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================================================
+             Society
+             ============================================================== -->
+
+        <section
+            class="page category"
+            data-page="society"
+            id="society"
+            hidden
+        >
+
+            <header class="page-heading">
+
+                <h1>Society<span class="accent">.</span></h1>
+
+                <p>
+                    Social structures, inequality, institutions,
+                    and everyday life.
+                </p>
+
+            </header>
+
+            <!-- Society essays will be added to this section. -->
+
+            <p class="empty-state">
+                No essays published yet.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================================================
+             Technology
+             ============================================================== -->
+
+        <section
+            class="page category"
+            data-page="technology"
+            id="technology"
+            hidden
+        >
+
+            <header class="page-heading">
+
+                <h1>Technology<span class="accent">.</span></h1>
+
+                <p>
+                    The systems we build and the ways those
+                    systems shape us.
+                </p>
+
+            </header>
+
+            <!-- Technology essays will be added to this section. -->
+
+            <p class="empty-state">
+                No essays published yet.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================================================
+             About
+             ============================================================== -->
+
+        <section
+            class="page about"
+            data-page="about"
+            id="about"
+            hidden
+        >
+
+            <header class="page-heading">
+
+                <h1>About<span class="accent">.</span></h1>
+
+            </header>
+
+            <div class="prose">
+
+                <p>
+                    Logical Human Behavior is an independent,
+                    data-driven publication exploring the intersection
+                    of culture, society, and technology.
+                </p>
+
+                <p>
+                    Through visual essays, research, and data
+                    visualization, the publication examines patterns
+                    in human behavior with curiosity, context,
+                    and attention to uncertainty.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================================================================
+         Site Footer
+         ================================================================== -->
+
+    <footer class="site-footer shell">
+
+        <div>
+
+            <a class="footer-brand" href="#home">
+                Logical Human Behavior<span class="accent">.</span>
+            </a>
+
+            <p>Culture, curiosity, &amp; correlations.</p>
+
+        </div>
+
+        <a class="footer-link" href="#about">About</a>
+
+    </footer>
+
+</body>
+
+</html>

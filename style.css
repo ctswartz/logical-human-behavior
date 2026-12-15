@@ -1,0 +1,495 @@
+/**
+ * Logical Human Behavior
+ * Global Stylesheet
+ *
+ * @file style.css
+ * @author Courtney Swartz
+ * @description Defines the publication's visual identity, typography,
+ *              layout, navigation, accessibility, and responsive design.
+ */
+
+
+/* ==========================================================================
+   01. Design Tokens
+   ========================================================================== */
+
+:root {
+
+    /* Color Palette */
+    --paper: #f7f4eb;
+    --ink: #24221f;
+    --muted: #615e56;
+    --indigo: #30275c;
+    --line: #c9c3b6;
+
+    /* Typography */
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: Arial, Helvetica, sans-serif;
+
+    /* Layout */
+    --max-width: 1280px;
+    --page-padding: clamp(20px, 5vw, 76px);
+
+}
+
+
+/* ==========================================================================
+   02. Base Styles and Reset
+   ========================================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--paper);
+    color: var(--ink);
+
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--indigo);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ==========================================================================
+   03. Global Layout
+   ========================================================================== */
+
+.shell {
+    width: min(100%, var(--max-width));
+    margin-inline: auto;
+    padding-inline: var(--page-padding);
+}
+
+main {
+    flex: 1;
+}
+
+.accent {
+    color: var(--indigo);
+}
+
+
+/* ==========================================================================
+   04. Accessibility
+   ========================================================================== */
+
+a:focus-visible {
+    outline: 2px solid var(--indigo);
+    outline-offset: 5px;
+}
+
+main:focus {
+    outline: none;
+}
+
+/* Keep the skip link hidden until activated by keyboard navigation. */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+
+    padding: 12px;
+
+    background-color: var(--ink);
+    color: var(--paper);
+
+    z-index: 10;
+}
+
+.skip-link:focus {
+    top: 10px;
+    color: var(--paper);
+}
+
+
+/* ==========================================================================
+   05. Site Header
+   ========================================================================== */
+
+.site-header {
+    position: relative;
+
+    min-height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+}
+
+/* Shared editorial rules for the header and footer. */
+
+.site-header::after,
+.site-footer::before {
+    content: "";
+
+    position: absolute;
+    left: var(--page-padding);
+    right: var(--page-padding);
+
+    height: 1px;
+
+    background-color: var(--ink);
+}
+
+.site-header::after {
+    bottom: 0;
+}
+
+.site-footer::before {
+    top: 0;
+}
+
+
+/* ==========================================================================
+   06. Brand Identity
+   ========================================================================== */
+
+.wordmark {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    font-family: var(--sans);
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1;
+}
+
+.wordmark .accent {
+    margin-left: -5px;
+}
+
+/* Geometric brand mark constructed from four circular elements. */
+
+.mark {
+    width: 24px;
+    height: 24px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 3px;
+
+    transform: rotate(-9deg);
+}
+
+.mark i {
+    background-color: var(--indigo);
+    border-radius: 50%;
+}
+
+.mark i:last-child {
+    background-color: transparent;
+    border: 1px solid var(--indigo);
+}
+
+
+/* ==========================================================================
+   07. Primary Navigation
+   ========================================================================== */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: clamp(18px, 3vw, 36px);
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+nav a {
+    padding-block: 8px;
+
+    transition: color 150ms ease;
+}
+
+/* Identify the currently active page. */
+
+nav a[aria-current="page"] {
+    color: var(--indigo);
+    box-shadow: inset 0 -2px var(--indigo);
+}
+
+
+/* ==========================================================================
+   08. Publication Masthead
+   ========================================================================== */
+
+.masthead {
+    padding-block: 42px 30px;
+
+    border-bottom: 1px solid var(--ink);
+}
+
+.masthead h1,
+.page-heading h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    letter-spacing: -0.065em;
+    line-height: 1.02;
+}
+
+.masthead h1 {
+    font-size: clamp(48px, 7.8vw, 106px);
+}
+
+/* Arrange the tagline and publication description beneath the title. */
+
+.masthead-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 28px;
+    margin-top: 24px;
+}
+
+.tagline {
+    font-family: var(--serif);
+    font-size: clamp(20px, 2.4vw, 29px);
+    font-style: italic;
+    line-height: 1.35;
+
+    color: var(--indigo);
+}
+
+.description {
+    max-width: 420px;
+
+    color: var(--muted);
+
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: right;
+}
+
+
+/* ==========================================================================
+   09. Essay Archive
+   ========================================================================== */
+
+.archive {
+    padding-block: 38px 70px;
+}
+
+.archive h2 {
+    font-family: var(--serif);
+    font-size: 33px;
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    line-height: 1.2;
+}
+
+/* Display a neutral message until published content is available. */
+
+.empty-state {
+    padding-block: 26px;
+
+    color: var(--muted);
+    font-size: 16px;
+}
+
+
+/* ==========================================================================
+   10. Category Pages
+   ========================================================================== */
+
+.category,
+.about {
+    padding-block: 45px 72px;
+}
+
+.page-heading {
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid var(--line);
+}
+
+.page-heading h1 {
+    font-size: clamp(52px, 7vw, 91px);
+}
+
+.page-heading p {
+    max-width: 620px;
+    margin-top: 12px;
+
+    color: var(--muted);
+}
+
+
+/* ==========================================================================
+   11. Editorial Content
+   ========================================================================== */
+
+.prose {
+    max-width: 670px;
+    padding-block: 24px;
+
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.75;
+}
+
+.prose p + p {
+    margin-top: 18px;
+}
+
+
+/* ==========================================================================
+   12. Site Footer
+   ========================================================================== */
+
+.site-footer {
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 20px;
+    padding-block: 27px 37px;
+}
+
+.footer-brand {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+}
+
+.site-footer p {
+    margin-top: 6px;
+
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.footer-link {
+    font-size: 14px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* ==========================================================================
+   13. Responsive Layouts
+   ========================================================================== */
+
+/* Tablet and narrow desktop layouts. */
+
+@media (max-width: 700px) {
+
+    .masthead {
+        padding-block: 30px 24px;
+    }
+
+    .masthead h1 {
+        font-size: clamp(42px, 11vw, 76px);
+    }
+
+    .masthead-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+    .description {
+        text-align: left;
+    }
+
+    .archive {
+        padding-block: 30px 45px;
+    }
+
+}
+
+/* Mobile layouts. */
+
+@media (max-width: 460px) {
+
+    .site-header {
+        flex-wrap: wrap;
+
+        gap: 8px;
+        padding-block: 17px 9px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+
+        gap: 10px;
+
+        font-size: 14px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+    }
+
+    .category,
+    .about {
+        padding-block: 30px 45px;
+    }
+
+}
+
+
+/* ==========================================================================
+   14. User Motion Preferences
+   ========================================================================== */
+
+/* Respect operating-system preferences for reduced motion. */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
