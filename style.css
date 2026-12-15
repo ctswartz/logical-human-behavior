@@ -198,8 +198,8 @@ main:focus {
 .wordmark-text {
     font-family: var(--sans);
     font-size: 27px;
-    font-weight: 600;
-    letter-spacing: 3px;
+    font-weight: 400;
+    letter-spacing: 4px;
     line-height: 1;
 }
 
